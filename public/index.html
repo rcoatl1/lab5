@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Automobile JSON</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>AutoMobile JSON Documents</h1>
+
+    <div class="container">
+        <h2>Insert a Document</h2>
+        <textarea id="insertTxt" rows="5" placeholder=' example: {"make":"tesla","model":"3"}'></textarea><br>
+        <button onclick="insertDocument()">Insert</button>
+
+        <h2>Search for Documents</h2>
+        <textarea id="searchTxt" rows="5" placeholder='{"make":"tesla"}'></textarea><br>
+        <button onclick="searchDocument()">Search</button>
+    
+        <h2>Results</h2>
+        <div id="results"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
